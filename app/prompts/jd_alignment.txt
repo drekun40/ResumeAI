@@ -1,0 +1,24 @@
+Given the following job description skills and the candidate's resume, suggest how to better align the resume with the job requirements.
+
+JOB DESCRIPTION SKILLS:
+{{ jd_skills_json }}
+
+CANDIDATE COVERED SKILLS:
+{{ covered_json }}
+
+CANDIDATE MISSING SKILLS:
+{{ missing_json }}
+
+Rules:
+- Do NOT suggest claiming skills the candidate does not have
+- Only suggest emphasis changes for skills already demonstrated
+- Suggest rephrasing bullets to highlight relevant experience
+
+Return JSON:
+{
+  "summary_suggestions": ["..."],
+  "bullet_suggestions": ["..."],
+  "interview_prep": ["..."]
+}
+
+Return ONLY the JSON object.

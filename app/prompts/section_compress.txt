@@ -1,0 +1,13 @@
+Compress the following resume section to reduce overall resume length while preserving the most impactful content.
+
+Rules:
+- Keep the strongest 3-4 bullets per role
+- Shorten bullets to under 15 words each
+- Remove redundant or low-impact content
+- Preserve all facts, companies, dates, and metrics
+
+SECTION CONTENT:
+{{ section_json }}
+
+Return the compressed content as a JSON array of objects matching the input structure.
+Return ONLY the JSON array.

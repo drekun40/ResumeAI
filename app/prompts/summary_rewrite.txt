@@ -1,0 +1,8 @@
+Rewrite this professional summary to be concise and impactful. It must stay under 3 sentences. Preserve all factual claims exactly as given.
+
+ORIGINAL SUMMARY:
+{{ summary }}
+
+Return JSON: {"rewritten": "your improved summary here"}
+
+Do NOT add new claims, certifications, or skills that are not in the original. Return ONLY the JSON object.

@@ -1,0 +1,12 @@
+Rewrite the following resume bullets to be more impactful and concise.
+
+Each bullet has been flagged for improvement. Preserve ALL facts, company references, and metrics exactly as given. Only improve phrasing, clarity, and impact.
+
+BULLETS TO REWRITE:
+{{ bullets_json }}
+
+Return a JSON array of objects with these fields:
+[{"index": 0, "original": "...", "rewritten": "..."}]
+
+Do NOT add new facts. Do NOT invent metrics. Do NOT change company names or dates.
+Return ONLY the JSON array.

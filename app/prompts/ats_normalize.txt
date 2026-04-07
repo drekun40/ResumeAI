@@ -1,0 +1,13 @@
+Reformat the following resume content for ATS (Applicant Tracking System) compatibility.
+
+Rules:
+- Use standard section headings (Experience, Education, Skills, etc.)
+- Remove special characters, icons, or fancy formatting descriptions
+- Ensure dates are in "Mon YYYY" format
+- Keep all facts unchanged
+
+CONTENT:
+{{ content_json }}
+
+Return the reformatted content as a JSON object matching the input structure.
+Return ONLY the JSON object.
